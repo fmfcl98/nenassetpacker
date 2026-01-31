@@ -1,25 +1,20 @@
-cmake_minimum_required(VERSION 3.16)
+cmake_minimum_required(VERSION 3.15)
+project(NenAssetCooker VERSION 1.0.0 LANGUAGES CXX)
 
-project(NenAssetCooker
-    VERSION 1.0
-    LANGUAGES CXX
-)
-
-# C++ standard
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
-set(CMAKE_CXX_EXTENSIONS OFF)
 
-# Executable
-add_executable(NenAssetCooker
-    src/main.cpp
+add_library(NenAssetCooker
     src/NenAssetCooker/AssetPacker.cpp
     src/NenAssetCooker/AssetUnpacker.cpp
+    Include/NenAssetCooker/AssetPacker.h
+    Include/NenAssetCooker/AssetUnpacker.h
 )
 
-# Include directories
-target_include_directories(NenAssetCooker
-    PRIVATE
-        ${CMAKE_CURRENT_SOURCE_DIR}/Include
+target_include_directories(NenAssetCooker PUBLIC 
+    $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/Include>
+    $<INSTALL_INTERFACE:include>
 )
 
+install(TARGETS NenAssetCooker DESTINATION lib)
+install(DIRECTORY Include/NenAssetCooker DESTINATION include)

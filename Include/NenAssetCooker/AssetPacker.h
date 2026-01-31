@@ -10,8 +10,8 @@ namespace nenassetcooker
 
     struct PendingAsset
     {
-        fs::path absolutePath;   
-        std::string virtualPath; 
+        fs::path absolutePath;
+        std::string virtualPath;
         uint64_t fileSize;
     };
 
@@ -22,17 +22,12 @@ namespace nenassetcooker
         int assetCount;
     };
 
-
-    
-#pragma pack(push, 1)
     struct AssetEntry
     {
         char name[64];
         uint32_t entryPoint;
         uint32_t size;
     };
-#pragma pack(pop)
-
 
     class AssetPacker
     {
@@ -45,6 +40,7 @@ namespace nenassetcooker
         std::string sourceDirectory;
 
         std::string version;
+
     public:
         void setVersion(const std::string &ver);
         void addTypeIdentification(uint32_t typeId, const std::string &description);

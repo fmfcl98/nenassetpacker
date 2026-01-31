@@ -3,22 +3,25 @@
 #include <vector>
 #include <unordered_map>
 #include <fstream>
-#include "AssetPacker.h" 
+#include "AssetPacker.h"
 
-namespace nenassetcooker {
+namespace nenassetcooker
+{
 
-    class AssetUnpacker {
+    class AssetUnpacker
+    {
     public:
         AssetUnpacker() = default;
         ~AssetUnpacker();
 
-        bool Initialize(const std::string& packPath);
+        bool Initialize(const std::string &packPath);
 
-        std::vector<char> LoadRawData(const std::string& virtualPath);
+        std::vector<char> LoadRawData(const std::string &virtualPath);
 
         void Unload();
 
         void setMagicNumber(int magic) { magicNumber = magic; }
+
     private:
         int magicNumber;
 
