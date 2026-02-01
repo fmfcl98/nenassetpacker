@@ -1,7 +1,7 @@
-#include "NenAssetCooker/AssetUnpacker.h"
+#include "NenAssetPacker/AssetUnpacker.h"
 #include <iostream>
 
-namespace nenassetcooker
+namespace nenassetpacker
 {
 
     AssetUnpacker::~AssetUnpacker()

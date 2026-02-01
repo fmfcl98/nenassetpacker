@@ -1,11 +1,11 @@
-#include "NenAssetCooker/AssetPacker.h"
+#include "NenAssetPacker/AssetPacker.h"
 #include <fstream>
 #include <iostream>
 #include <cstring>
 #include <filesystem>
 #include <iomanip>
 #include <sstream>
-namespace nenassetcooker
+namespace nenassetpacker
 {
 
     AssetPacker::AssetPacker(std::string sourceDir)

@@ -5,7 +5,7 @@
 #include <fstream>
 #include "AssetPacker.h"
 
-namespace nenassetcooker
+namespace nenassetpacker
 {
 
     class AssetUnpacker

@@ -5,7 +5,7 @@
 
 #include <filesystem>
 namespace fs = std::filesystem;
-namespace nenassetcooker
+namespace nenassetpacker
 {
 
     struct PendingAsset
