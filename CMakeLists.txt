@@ -12,9 +12,9 @@ add_library(NenAssetPacker
 )
 
 target_include_directories(NenAssetPacker PUBLIC 
-    $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/Include>
+    $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
     $<INSTALL_INTERFACE:include>
 )
 
 install(TARGETS NenAssetPacker DESTINATION lib)
-install(DIRECTORY Include/NenAssetPacker DESTINATION include)
+install(DIRECTORY include/NenAssetPacker DESTINATION include)
