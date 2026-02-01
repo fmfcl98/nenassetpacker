@@ -7,8 +7,8 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 add_library(NenAssetPacker
     src/NenAssetPacker/AssetPacker.cpp
     src/NenAssetPacker/AssetUnpacker.cpp
-    Include/NenAssetPacker/AssetPacker.h
-    Include/NenAssetPacker/AssetUnpacker.h
+    include/NenAssetPacker/AssetPacker.h
+    include/NenAssetPacker/AssetUnpacker.h
 )
 
 target_include_directories(NenAssetPacker PUBLIC 
